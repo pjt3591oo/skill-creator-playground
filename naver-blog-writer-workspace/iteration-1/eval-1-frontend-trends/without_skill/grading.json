@@ -1,0 +1,13 @@
+{
+  "eval_id": 1,
+  "run_type": "without_skill",
+  "expectations": [
+    {"text": "서론-본론-결론 구조가 명확하게 구분되어 있다", "passed": true, "evidence": "서론 → 10개 트렌드 섹션 → 마무리 구조 있음"},
+    {"text": "Q&A 섹션에 2-3개의 예상 질문과 답변이 포함되어 있다", "passed": false, "evidence": "Q&A 섹션이 없음"},
+    {"text": "글 하단에 해시태그(#키워드) 형식의 SEO 태그가 포함되어 있다", "passed": false, "evidence": "태그 없음"},
+    {"text": "참고 자료 링크가 포함되어 있다", "passed": false, "evidence": "참고 자료 링크 없음"},
+    {"text": "~합니다/~입니다 경어체가 일관되게 사용되었다", "passed": false, "evidence": "캐주얼 톤 혼재: '살펴보시죠', '여러분은... 남겨주세요!' 등 비일관적"},
+    {"text": "올바른 마크다운 형식(H1, H2, H3 등)으로 작성되었다", "passed": true, "evidence": "H1, H2, 리스트 등 마크다운 사용"},
+    {"text": "전문 용어에 괄호 설명이 붙어 있다", "passed": false, "evidence": "대부분의 전문 용어에 설명 없음 (Islands Architecture, PPR 등)"}
+  ]
+}

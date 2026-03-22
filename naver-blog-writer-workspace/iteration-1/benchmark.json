@@ -1,0 +1,85 @@
+{
+  "skill_name": "naver-blog-writer",
+  "iteration": 1,
+  "configurations": [
+    {
+      "name": "with_skill",
+      "evals": [
+        {
+          "eval_name": "mcp-blog-post",
+          "pass_rate": 1.0,
+          "passed": 7,
+          "total": 7,
+          "duration_seconds": 115.1,
+          "total_tokens": 43873
+        },
+        {
+          "eval_name": "frontend-trends-blog",
+          "pass_rate": 1.0,
+          "passed": 7,
+          "total": 7,
+          "duration_seconds": 130.1,
+          "total_tokens": 35593
+        },
+        {
+          "eval_name": "kubernetes-intro-blog",
+          "pass_rate": 1.0,
+          "passed": 7,
+          "total": 7,
+          "duration_seconds": 148.2,
+          "total_tokens": 38588
+        }
+      ],
+      "aggregate": {
+        "mean_pass_rate": 1.0,
+        "stddev_pass_rate": 0.0,
+        "mean_duration_seconds": 131.1,
+        "stddev_duration_seconds": 13.5,
+        "mean_tokens": 39351,
+        "stddev_tokens": 3395
+      }
+    },
+    {
+      "name": "without_skill",
+      "evals": [
+        {
+          "eval_name": "mcp-blog-post",
+          "pass_rate": 0.714,
+          "passed": 5,
+          "total": 7,
+          "duration_seconds": 67.5,
+          "total_tokens": 27725
+        },
+        {
+          "eval_name": "frontend-trends-blog",
+          "pass_rate": 0.286,
+          "passed": 2,
+          "total": 7,
+          "duration_seconds": 77.8,
+          "total_tokens": 28423
+        },
+        {
+          "eval_name": "kubernetes-intro-blog",
+          "pass_rate": 0.571,
+          "passed": 4,
+          "total": 7,
+          "duration_seconds": 78.6,
+          "total_tokens": 28599
+        }
+      ],
+      "aggregate": {
+        "mean_pass_rate": 0.524,
+        "stddev_pass_rate": 0.176,
+        "mean_duration_seconds": 74.6,
+        "stddev_duration_seconds": 5.0,
+        "mean_tokens": 28249,
+        "stddev_tokens": 376
+      }
+    }
+  ],
+  "delta": {
+    "pass_rate": "+0.476 (100% vs 52.4%)",
+    "duration": "+56.5s (131.1s vs 74.6s)",
+    "tokens": "+11102 (39351 vs 28249)"
+  }
+}

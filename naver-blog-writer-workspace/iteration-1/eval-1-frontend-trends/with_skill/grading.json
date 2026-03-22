@@ -1,0 +1,13 @@
+{
+  "eval_id": 1,
+  "run_type": "with_skill",
+  "expectations": [
+    {"text": "서론-본론-결론 구조가 명확하게 구분되어 있다", "passed": true, "evidence": "서론(도입부 1문단) → 본론(7개 트렌드 섹션) → 마무리(결론 요약) 구조 명확"},
+    {"text": "Q&A 섹션에 2-3개의 예상 질문과 답변이 포함되어 있다", "passed": true, "evidence": "3개 Q&A: React 1위 여부, 백엔드 필요성, AI 대체 가능성"},
+    {"text": "글 하단에 해시태그(#키워드) 형식의 SEO 태그가 포함되어 있다", "passed": true, "evidence": "#프론트엔드개발 #프론트엔드트렌드2025 등 10개 태그"},
+    {"text": "참고 자료 링크가 포함되어 있다", "passed": true, "evidence": "6개 참고 자료 링크 (React, Next.js, Vite, Tailwind, State of JS, Web.dev)"},
+    {"text": "~합니다/~입니다 경어체가 일관되게 사용되었다", "passed": true, "evidence": "전체 글에서 경어체 일관 사용"},
+    {"text": "올바른 마크다운 형식(H1, H2, H3 등)으로 작성되었다", "passed": true, "evidence": "H1, H2, 코드 블록, 테이블, 리스트 모두 올바른 마크다운"},
+    {"text": "전문 용어에 괄호 설명이 붙어 있다", "passed": true, "evidence": "메타 프레임워크(Meta Framework), 사실상 표준(de facto standard), HMR(Hot Module Replacement) 등 설명 포함"}
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "eval_id": 2,
+  "eval_name": "kubernetes-intro-blog",
+  "prompt": "쿠버네티스(Kubernetes) 입문자를 위한 블로그 글을 써줘. 도커와의 차이점도 포함해줘",
+  "assertions": [
+    {"id": "has_structure", "text": "서론-본론-결론 구조가 명확하게 구분되어 있다"},
+    {"id": "has_qa_section", "text": "Q&A 섹션에 2-3개의 예상 질문과 답변이 포함되어 있다"},
+    {"id": "has_seo_tags", "text": "글 하단에 해시태그(#키워드) 형식의 SEO 태그가 포함되어 있다"},
+    {"id": "has_references", "text": "참고 자료 링크가 포함되어 있다"},
+    {"id": "consistent_formal_tone", "text": "~합니다/~입니다 경어체가 일관되게 사용되었다"},
+    {"id": "valid_markdown", "text": "올바른 마크다운 형식(H1, H2, H3 등)으로 작성되었다"},
+    {"id": "has_term_explanations", "text": "전문 용어에 괄호 설명이 붙어 있다"}
+  ]
+}

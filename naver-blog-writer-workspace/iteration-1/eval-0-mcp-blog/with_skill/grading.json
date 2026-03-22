@@ -1,0 +1,13 @@
+{
+  "eval_id": 0,
+  "run_type": "with_skill",
+  "expectations": [
+    {"text": "서론-본론-결론 구조가 명확하게 구분되어 있다", "passed": true, "evidence": "서론(도입부 2문단) → 본론(MCP란/아키텍처/기능/생태계/구축/보안 6개 섹션) → 마무리(결론 요약) 구조가 명확"},
+    {"text": "Q&A 섹션에 2-3개의 예상 질문과 답변이 포함되어 있다", "passed": true, "evidence": "3개 Q&A 포함: API 통합 차이점, 프로그래밍 언어 선택, 로컬/원격 지원 여부"},
+    {"text": "글 하단에 해시태그(#키워드) 형식의 SEO 태그가 포함되어 있다", "passed": true, "evidence": "#MCP #ModelContextProtocol #Claude 등 10개 태그 포함"},
+    {"text": "참고 자료 링크가 포함되어 있다", "passed": true, "evidence": "5개 공식 문서 링크 포함 (modelcontextprotocol.io)"},
+    {"text": "~합니다/~입니다 경어체가 일관되게 사용되었다", "passed": true, "evidence": "전체 글에서 ~합니다/~입니다 경어체 일관 사용"},
+    {"text": "올바른 마크다운 형식(H1, H2, H3 등)으로 작성되었다", "passed": true, "evidence": "H1 제목, H2 소제목 6개, H3 세부 항목, 코드 블록, 테이블 모두 올바른 마크다운"},
+    {"text": "전문 용어에 괄호 설명이 붙어 있다", "passed": true, "evidence": "프리미티브(Primitive, 기본 구성 요소), 퓨샷(Few-shot), STDIO(Standard Input/Output) 등 설명 포함"}
+  ]
+}

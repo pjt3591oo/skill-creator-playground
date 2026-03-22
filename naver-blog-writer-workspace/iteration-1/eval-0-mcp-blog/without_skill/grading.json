@@ -1,0 +1,13 @@
+{
+  "eval_id": 0,
+  "run_type": "without_skill",
+  "expectations": [
+    {"text": "서론-본론-결론 구조가 명확하게 구분되어 있다", "passed": true, "evidence": "서론(MCP 소개) → 본론(구조/기능/사용법/장점/개발) → 마무리 구조 있음"},
+    {"text": "Q&A 섹션에 2-3개의 예상 질문과 답변이 포함되어 있다", "passed": false, "evidence": "Q&A 섹션이 없음"},
+    {"text": "글 하단에 해시태그(#키워드) 형식의 SEO 태그가 포함되어 있다", "passed": true, "evidence": "하단에 #MCP #ModelContextProtocol 등 태그 포함 (이탤릭 형식)"},
+    {"text": "참고 자료 링크가 포함되어 있다", "passed": true, "evidence": "3개 참고 링크 포함"},
+    {"text": "~합니다/~입니다 경어체가 일관되게 사용되었다", "passed": true, "evidence": "대부분 경어체 사용, 약간의 비일관성 있으나 전반적으로 양호"},
+    {"text": "올바른 마크다운 형식(H1, H2, H3 등)으로 작성되었다", "passed": true, "evidence": "H1, H2, H3, 코드 블록, 테이블 사용"},
+    {"text": "전문 용어에 괄호 설명이 붙어 있다", "passed": false, "evidence": "일부 용어에만 설명 (Server-Sent Events 등), 대부분 설명 없이 사용"}
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "skill_name": "naver-blog-writer",
+  "evals": [
+    {
+      "id": 0,
+      "prompt": "Claude MCP(Model Context Protocol)에 대해 네이버 블로그에 올릴 글을 써줘",
+      "expected_output": "MCP에 대한 전문적인 블로그 포스트 (마크다운), 서론-본론-결론-Q&A 구조, SEO 태그 포함, 참고 자료 링크 포함",
+      "files": []
+    },
+    {
+      "id": 1,
+      "prompt": "2024-2025년 프론트엔드 개발 트렌드에 대해 블로그 포스팅 하나 작성해줘",
+      "expected_output": "프론트엔드 트렌드 블로그 포스트 (마크다운), 서론-본론-결론-Q&A 구조, SEO 태그 포함, 참고 자료 링크 포함",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "쿠버네티스(Kubernetes) 입문자를 위한 블로그 글을 써줘. 도커와의 차이점도 포함해줘",
+      "expected_output": "쿠버네티스 입문 블로그 포스트 (마크다운), 도커 비교 포함, 서론-본론-결론-Q&A 구조, SEO 태그 포함, 참고 자료 링크 포함",
+      "files": []
+    }
+  ]
+}
